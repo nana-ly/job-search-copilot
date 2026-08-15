@@ -1,0 +1,5 @@
+interface:
+  display_name: "求职副驾"
+  short_description: "按 JD 定向改简历、维护证据事实库并准备面试与投递"
+  default_prompt: "Use $job-search-copilot to analyze this JD and tailor my resume without inventing experience."
+
